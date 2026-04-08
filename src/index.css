@@ -1,0 +1,97 @@
+/* ============================================================
+   Design tokens — light mode
+   ============================================================ */
+:root {
+  /* Palette */
+  --bg:            #f0f2f5;
+  --surface:       #ffffff;
+  --surface2:      #f4f6f9;
+  --border:        #e2e5ea;
+  --accent:        #2563eb;   /* blue — camera button */
+  --accent2:       #7c3aed;   /* purple — upload button */
+  --danger:        #ef4444;
+  --text-primary:  #111827;
+  --text-muted:    #6b7280;
+
+  /* Misc */
+  --radius:        12px;
+  --shadow:        0 2px 8px rgba(0,0,0,0.08), 0 1px 3px rgba(0,0,0,0.05);
+
+  /* Typography */
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Menlo, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-primary);
+  background: var(--bg);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+
+  color-scheme: light dark;
+}
+
+/* ============================================================
+   Dark mode overrides
+   ============================================================ */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:           #0f1117;
+    --surface:      #1a1d27;
+    --surface2:     #222535;
+    --border:       #2d3148;
+    --accent:       #3b82f6;
+    --accent2:      #8b5cf6;
+    --danger:       #f87171;
+    --text-primary: #f1f5f9;
+    --text-muted:   #94a3b8;
+    --shadow:       0 2px 8px rgba(0,0,0,0.4), 0 1px 3px rgba(0,0,0,0.3);
+  }
+}
+
+/* ============================================================
+   Reset / base
+   ============================================================ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#root {
+  width: 100%;
+  min-height: 100dvh;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--sans);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  font-family: var(--sans);
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
